@@ -1,7 +1,5 @@
-Pedagogické portfolio <br>
-Magisterské studium <br>
-Bc. Luboš Fojt (T26726) <br>
-Katedra technické a informační výchovy <br>
-Pedagogická fakulta, UPOL
+# Didaktická část
+
+Tato část portfolia slouží k prezentaci relevantních metodických a didaktických souborů, jako jsou výukové materiály, prezentace, plány hodin, výukové aplikace, odkazy na online testy, které jsem vytvořil, pracovní listy a další.
 
 
